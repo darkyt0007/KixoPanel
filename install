@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+
+set -e
+
+clear
+
+echo "====================================="
+echo "        KIXO PANEL INSTALLER"
+echo "====================================="
+
+echo "Updating packages..."
+apt update
+
+echo "Installing curl..."
+apt install -y curl
+
+echo "Done!"
